@@ -1,145 +1,145 @@
 [
     {
-        "id":"cursesM",
+        "id": 1,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/curses/medium/TestCurse.png"
             }
         },
         "condition": {
             "urlFilter": "*/curses/medium/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/curses/medium/TestCurse.png"
+                "image"
             ]
         }
     }, 
     {
-        "id":"cursesS",
+        "id": 2,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/curses/small/TestCurseS.png"
             }
         },
         "condition": {
             "urlFilter": "*/curses/small/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/curses/small/TestCurseS.png"
+                "image"
             ]
         }
     }, 
     {
-        "id": "elements", 
+        "id": 3,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/elements/TestElement.png"
             }
         },
         "condition": {
             "urlFilter": "*/elements/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/elements/TestElement.png"
+                "image"
             ]
         }
     }, 
     {
-        "id": "guardiansL", 
+        "id": 4,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/guardians/large/TestGuardian.png"
             }
         },
         "condition": {
             "urlFilter": "*/guardians/large/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/guardians/large/TestGuardian.png"
+                "image"
             ]
         }
     }, 
     {
-        "id": "guardiansM", 
+        "id": 5,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/guardians/medium/TestGuardianM.png"
             }
         },
         "condition": {
             "urlFilter": "*/guardians/medium/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/guardians/medium/TestGuardianM.png"
+                "image"
             ]
         }
     }, 
     {
-        "id": "guardiansS", 
+        "id": 6,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/guardians/small/TestGuardianS.png"
             }
         },
         "condition": {
             "urlFilter": "*/guardians/small/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/guardians/small/TestGuardianS.png"
+                "image"
             ]
         }
     }, 
     {
-        "id": "itemsTest", 
+        "id": 7,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/items/TestItem.png"
             }
         },
         "condition": {
             "urlFilter": "*/items/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/items/TestItem.png"
+                "image"
             ]
         }
     }, 
     {
-        "id": "screens", 
+        "id": 8,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/screens/TestScreen.png"
             }
         },
         "condition": {
             "urlFilter": "*/screens/*.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/screens/TestScreen.png"
+                "image"
             ]
         }
     },
     {
-        "id": "logo", 
+        "id": 9,
         "priority": 1,
         "action": {
             "type": "redirect",
             "redirect": {
-                "url": "https://godfield.net"
+                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/TestLogo.png"
             }
         },
         "condition": {
             "urlFilter": "*/logo.webp",
             "resourceType": [
-                "https://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/TestLogo.png"
+                "image"
             ]
         }
     }

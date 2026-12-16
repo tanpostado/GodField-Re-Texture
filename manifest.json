@@ -1,7 +1,7 @@
 {
-    "manifest_version":3,
-    "name":"GodFieldReTexture",
-    "version":"1.0",
+    "manifest_version": 3,
+    "name": "GodFieldReTexture",
+    "version": "1.0",
     "permissions": [
         "declarativeNetRequest"
     ],
@@ -16,15 +16,5 @@
                 "path": "rules.json"
             }
         ]
-    },
-    "web_acessible_resources": [
-        {
-            "resources": [ 
-                "*://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/*" 
-            ],
-            "matches": [
-                "*://godfield.net/*"
-            ]
-        }
-    ]
+    }
 }
