@@ -1,0 +1,162 @@
+[
+    {
+        "id":"cursesM",
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/curses/medium/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id":"cursesS",
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/curses/small/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "elements", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/elements/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/folder/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "guardiansL", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/guardians/large/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "guardiansM", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/guardians/medium/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "guardiansS", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/guardians/small/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "itemsTest", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/items/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }, 
+    {
+        "id": "screens", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/screens/*.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    },
+    {
+        "id": "logo", 
+        "priority": 1,
+        "action": {
+            "type": "redirect",
+            "redirect": {
+                "url": "https://godfield.net"
+            }
+        },
+        "condition": {
+            "urlFilter": "*/logo.webp",
+            "resourceType": [
+                "gitlink/*.png"
+            ]
+        }
+    }
+]

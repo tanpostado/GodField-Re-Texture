@@ -1,0 +1,30 @@
+{
+    "manifest_version":3,
+    "name":"GodFieldReTexture",
+    "version":"1.0",
+    "permissions": [
+        "declarativeNetRequest"
+    ],
+    "host_permissions": [
+        "*://godfield.net/*"
+    ],
+    "declarative_net_request": {
+        "rule_resources": [ 
+            {
+                "id": "ReTexture",
+                "enabled": true,
+                "path": "rules.json"
+            }
+        ]
+    },
+    "web_acessible_resources": [
+        {
+            "resources": [ 
+                "replace after init push" 
+            ],
+            "matches": [
+                "*://godfield.net/*"
+            ]
+        }
+    ]
+}
