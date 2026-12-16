@@ -20,7 +20,7 @@
     "web_acessible_resources": [
         {
             "resources": [ 
-                "replace after init push" 
+                "*://github.com/tanpostado/GodField-Re-Texture/blob/main/newTextures/*" 
             ],
             "matches": [
                 "*://godfield.net/*"
