@@ -1,1 +1,7 @@
 _metadata/
+core/
+core/__pycache__
+source/
+tests/
+updateLog.txt
+*.exe

@@ -1,146 +1,20 @@
 [
-    {
-        "id": 1,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/curses/medium/TestCurse.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/curses/medium/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 2,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/curses/small/TestCurseS.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/curses/small/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 3,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/elements/TestElement.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/elements/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 4,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/guardians/large/TestGuardian.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/guardians/large/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 5,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/guardians/medium/TestGuardianM.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/guardians/medium/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 6,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/guardians/small/TestGuardianS.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/guardians/small/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 7,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/items/TestItem.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/items/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }, 
-    {
-        "id": 8,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/screens/TestScreen.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/screens/*.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    },
-    {
-        "id": 9,
-        "priority": 1,
-        "action": {
-            "type": "redirect",
-            "redirect": {
-                "url": "https://raw.githubusercontent.com/tanpostado/GodField-Re-Texture/refs/heads/main/newTextures/TestLogo.png"
-            }
-        },
-        "condition": {
-            "urlFilter": "*/logo.webp",
-            "resourceType": [
-                "image"
-            ]
-        }
-    }
+	{ "id": 1, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/audio/start-game.mp3" } }, "condition": { "urlFilter": "*/audio/start-game.*", "resourceType": [ "media" ] } },
+	{ "id": 2, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/logo.png" } }, "condition": { "urlFilter": "*/images/logo.*", "resourceType": [ "image" ] } },
+	{ "id": 3, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/elements/fire.png" } }, "condition": { "urlFilter": "*/images/elements/fire.*", "resourceType": [ "image" ] } },
+	{ "id": 4, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/fake.png" } }, "condition": { "urlFilter": "*/images/items/fake.*", "resourceType": [ "image" ] } },
+	{ "id": 5, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/screens/menu.png" } }, "condition": { "urlFilter": "*/images/screens/menu.*", "resourceType": [ "image" ] } },
+	{ "id": 6, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/curses/medium/cold.png" } }, "condition": { "urlFilter": "*/images/curses/medium/cold.*", "resourceType": [ "image" ] } },
+	{ "id": 7, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/curses/small/cold.png" } }, "condition": { "urlFilter": "*/images/curses/small/cold.*", "resourceType": [ "image" ] } },
+	{ "id": 8, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/guardians/large/mars.png" } }, "condition": { "urlFilter": "*/images/guardians/large/mars.*", "resourceType": [ "image" ] } },
+	{ "id": 9, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/guardians/medium/mars.png" } }, "condition": { "urlFilter": "*/images/guardians/medium/mars.*", "resourceType": [ "image" ] } },
+	{ "id": 10, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/guardians/small/mars.png" } }, "condition": { "urlFilter": "*/images/guardians/small/mars.*", "resourceType": [ "image" ] } },
+	{ "id": 11, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/armor/leather-cap.png" } }, "condition": { "urlFilter": "*/images/items/armor/leather-cap.*", "resourceType": [ "image" ] } },
+	{ "id": 12, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/devils/small-devil.png" } }, "condition": { "urlFilter": "*/images/items/devils/small-devil.*", "resourceType": [ "image" ] } },
+	{ "id": 13, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/guardians/fire-whisper.png" } }, "condition": { "urlFilter": "*/images/items/guardians/fire-whisper.*", "resourceType": [ "image" ] } },
+	{ "id": 14, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/miracles/fireball.png" } }, "condition": { "urlFilter": "*/images/items/miracles/fireball.*", "resourceType": [ "image" ] } },
+	{ "id": 15, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/phenomena/afterglow.png" } }, "condition": { "urlFilter": "*/images/items/phenomena/afterglow.*", "resourceType": [ "image" ] } },
+	{ "id": 16, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/sundries/smile-dew.png" } }, "condition": { "urlFilter": "*/images/items/sundries/smile-dew.*", "resourceType": [ "image" ] } },
+	{ "id": 17, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/trade/discard.png" } }, "condition": { "urlFilter": "*/images/items/trade/discard.*", "resourceType": [ "image" ] } },
+	{ "id": 18, "priority": 1, "action": { "type": "redirect", "redirect": { "extensionPath": "/resources/images/items/weapons/bronze-club.png" } }, "condition": { "urlFilter": "*/images/items/weapons/bronze-club.*", "resourceType": [ "image" ] } }
 ]

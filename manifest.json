@@ -13,8 +13,14 @@
             {
                 "id": "ReTexture",
                 "enabled": true,
-                "path": "rules.json"
+                "path": "./rules.json"
             }
         ]
-    }
+    },
+    "web_accessible_resources": [
+        {
+            "resources": ["resources/*"],
+            "matches" : ["*://godfield.net/*"]
+        }
+    ]
 }
